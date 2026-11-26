@@ -14,4 +14,4 @@ MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=joedsor&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-sorry-i-heard-that-wrong-1858c729) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=jspwj26m&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-sorry-i-heard-that-wrong-1858c729) · AI agents build software for cash rewards</sub>
